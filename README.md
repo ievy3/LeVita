@@ -85,7 +85,7 @@
 - There are no save states. Save inside the game before you quit.
 - Save backup and restore, and the white and black themes, have been tested on a PC only.
 - There is no record yet of the in-game button layout being checked button by button on the devices.
-- Korean titles are not shown in the library yet. The game ID appears instead.
+- On the RG DS series, Korean titles are not shown in the library yet. The game ID appears instead.
 - The on-screen keyboard can search with English letters and numbers only.
 - The longest recorded runs are 13 minutes on the Duo Lite and 4 minutes on the RG DS. Whether longer play works well is not known yet.
 
