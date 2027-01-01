@@ -1,0 +1,102 @@
+<p align="center"><a href="README.md">English</a> · <strong>한국어</strong> · <a href="README.zh-CN.md">简体中文</a></p>
+
+<p align="center"><img src="assets/banner.svg" width="100%" alt="LeVita, 두 화면 게임기용 PS Vita 에뮬레이터, 개발 중"></p>
+
+<p align="center"><strong>BananaOS를 쓰는 Retroid Pocket Duo Lite와 Anbernic RG DS 시리즈용 PS Vita 에뮬레이터. 두 화면에 맞춰 만들고 있습니다.</strong></p>
+
+<p align="center"><em>개발 중 · 아직 공개된 빌드는 없습니다</em></p>
+
+<p align="center"><sub>Vita3K를 바탕으로 만든 독립 프로젝트이며 Vita3K 공식 빌드가 아닙니다. Sony Interactive Entertainment, Anbernic, Retroid와도 관계없습니다. 게임과 PS Vita 펌웨어는 들어 있지 않습니다.</sub></p>
+
+<p align="center">
+  <a href="assets/screenshots/library.jpg"><img src="assets/screenshots/library.jpg" width="23%" alt="위 화면에 고른 게임의 그림이 나오는 게임 목록"></a>
+  <a href="assets/screenshots/detail.jpg"><img src="assets/screenshots/detail.jpg" width="23%" alt="게임 정보"></a>
+  <a href="assets/screenshots/carousel.jpg"><img src="assets/screenshots/carousel.jpg" width="23%" alt="캐러셀 보기"></a>
+  <a href="assets/screenshots/white.jpg"><img src="assets/screenshots/white.jpg" width="23%" alt="화이트 테마"></a>
+</p>
+
+<p align="center"><sub>그림마다 위쪽이 위 화면, 아래쪽이 아래 화면입니다. LeVita의 실제 화면 코드를 PC에서 돌려 그렸습니다. 게임은 모두 지어낸 것이며 이름이 같은 실제 게임과는 관계없습니다. 게임 그림은 AI로 만들었고, 플레이 시간과 설정 값은 예시입니다. 실제 게임은 표지 대신 네모난 아이콘과 제목으로 나옵니다.</sub></p>
+
+<details>
+<summary>화면 더 보기: 목록 보기, 검색, 설정, 블랙 테마, 게임 중 아래 화면</summary>
+
+<p align="center">
+  <a href="assets/screenshots/list.jpg"><img src="assets/screenshots/list.jpg" width="18%" alt="목록 보기"></a>
+  <a href="assets/screenshots/search.jpg"><img src="assets/screenshots/search.jpg" width="18%" alt="검색과 화면 키보드"></a>
+  <a href="assets/screenshots/settings.jpg"><img src="assets/screenshots/settings.jpg" width="18%" alt="라이브러리 설정"></a>
+  <a href="assets/screenshots/black.jpg"><img src="assets/screenshots/black.jpg" width="18%" alt="블랙 테마"></a>
+  <br>
+  <a href="assets/screenshots/touchpad.png"><img src="assets/screenshots/touchpad.png" width="27%" alt="게임 중 아래 화면의 뒷면 터치패드"></a>
+  <a href="assets/screenshots/pause.png"><img src="assets/screenshots/pause.png" width="27%" alt="게임 중 아래 화면의 일시정지 메뉴"></a>
+</p>
+
+<p align="center"><sub>마지막 두 장은 Duo Lite에서 게임을 켠 채 저장한 아래 화면입니다.</sub></p>
+
+</details>
+
+## 먼저 알아 두세요
+
+- **개발 중입니다.** 아직 내려받을 수 있는 것이 없고, 소스 코드도 아직 여기에 올리지 않았습니다.
+- **상용 게임은 두 편의 일부만 시험했습니다.** RPG는 첫 전투를 조금 지난 곳까지, 3D 액션 게임은 여러 챕터의 짧은 장면을 시험했습니다. 두 게임이 끝까지 되는지, 다른 게임도 되는지는 아직 모릅니다.
+- **메뉴는 한국어뿐입니다.** 언어를 바꾸는 기능은 아직 없습니다.
+- 본인의 PS Vita에서 직접 추출한 게임이 필요합니다. PS Vita 펌웨어도 필요합니다. 게임기에서 게임을 설치하는 메뉴는 없어서, 지금은 PC의 Vita3K로 설치한 폴더를 옮겨 씁니다.
+
+## 기기별 상태
+
+| 기기 | 상태 | 기본 내부 해상도 |
+| --- | --- | --- |
+| Retroid Pocket **Duo Lite** | 기기 한 대에서 시험 중 | 1배 (960×544) |
+| Anbernic **RG DS** | 기기 한 대에서 시험 중 | 2/3배 (640×362) |
+| Anbernic **RG DS Plus** | 초기판만 기기에서 실행. 지금 판은 PC에서 게임 목록만 확인 | 1배 (960×544) |
+
+- **Duo Lite.** 스피커 소리와 손가락 터치는 아직 확인하지 못했습니다.
+- **RG DS.** BananaOS 0.8.1에서 시험했습니다. 스피커 소리는 RPG로만, 터치는 시험용 입력으로만 확인했습니다.
+- **RG DS Plus.** 초기판으로 RPG의 첫 이야기 장면까지 실행했습니다. 화면에 띄우지 않고 소리도 끈 시험이어서 실제 화면, 소리, 터치는 아직 확인하지 못했습니다.
+
+## 주요 기능
+
+- **두 화면을 쓰는 게임 목록.** 위 화면에는 고른 게임의 그림, 플레이 시간, 마지막 실행일, 그래픽 설정이 나오고 아래 화면에는 목록이 나옵니다. 그리드, 목록, 캐러셀로 바꿔 볼 수 있고 전체, 최근, 즐겨찾기 탭이 있습니다.
+- **아래 화면으로 터치.** Duo Lite와 RG DS에서는 게임 중에 아래 화면이 PS Vita의 뒷면 터치패드나 앞면 터치스크린이 됩니다. 아래에도 게임 화면을 띄우고 **앞면 터치**를 고르면 보이는 곳을 바로 누를 수 있습니다.
+- **게임 중에 바꾸는 설정.** 일시정지 메뉴에서 최적화 항목과 내부 해상도를 바꿉니다. 게임마다 따로 저장할 수 있고, 항목마다 짧은 설명이 나옵니다. 일부는 게임을 다시 시작해야 적용됩니다.
+- **내부 해상도 여덟 단계.** 0.5배부터 2배까지 고릅니다.
+- **세이브 백업과 복원.** 게임 안에서 저장한 세이브를 백업했다가 나중에 복원합니다. 복원 직전의 세이브도 따로 남깁니다.
+- **정렬과 검색.** 제목순, 최근 실행순, 플레이 시간순으로 정렬합니다. 제목이 일본어로 나오는 게임도 게임 데이터 안에 영어 제목이 있으면 영어로 찾을 수 있습니다.
+- **테마 3종.** 블루, 화이트, 블랙. 게임 중 메뉴도 같은 색을 씁니다.
+- **게임 코드를 바로 실행.** PS Vita 게임은 32비트 ARM 코드입니다. Duo Lite와 RG DS에서는 이 코드를 변환하지 않고 게임기의 CPU에서 바로 실행합니다. 바로 실행할 수 없을 때만 Vita3K의 변환 방식을 씁니다.
+- **기기마다 맞춘 그래픽.** GPU나 화면이 서로 달라 설정을 기기별로 나눴습니다. RG DS에서는 3DS 에뮬레이터 [Peel](https://github.com/ievy3/Peel)에 쓴 Mesa 그래픽 드라이버를 앱 안에 넣어 쓰고, 시스템 드라이버는 그대로 둡니다.
+
+## 기본 조작
+
+| 화면 | 버튼 | 동작 |
+| --- | --- | --- |
+| 게임 목록 | **A** / **X** / **Y** | 실행 / 즐겨찾기 / 게임 정보 |
+| 게임 목록 | **L** · **R** / **L2** · **R2** | 탭 이동 / 페이지 이동 |
+| 게임 목록 | **START** / **L3** / **R3** | 설정 / 검색 / 보기 바꾸기 |
+| 게임 중 | 아래 화면의 **일시정지** | 일시정지 메뉴 열기 |
+| 게임 중 | 아래 화면의 **뒷면 터치** · **앞면 터치** | 터치할 면 고르기 |
+| 게임 중 | 아래 화면의 **게임 화면** | 아래 화면에도 게임 띄우기 |
+| 일시정지 메뉴 | PS Vita의 **✕** / **○** | 선택 / 뒤로 |
+
+## 알려진 한계
+
+- Duo Lite에서 3D 액션 게임을 103번 켜는 동안 한 번은 첫 화면이 나오기 전에 저절로 꺼졌습니다. 원인은 아직 모릅니다.
+- Duo Lite에서는 일부 3D 장면을 한 줄 걸러 그리고 빈 줄을 채웁니다. 가는 선이 흐려지거나 떨릴 수 있습니다.
+- 잔향과 필터 같은 일부 소리 처리가 아직 없어 게임 소리가 원래와 다를 수 있습니다.
+- 아무 때나 저장하는 상태 저장 기능은 없습니다. 끄기 전에 게임 안에서 저장해야 합니다.
+- 세이브 백업과 복원, 화이트와 블랙 테마는 PC에서만 시험했습니다.
+- 게임 안의 버튼 배치를 기기에서 하나씩 눌러 확인한 기록은 아직 없습니다.
+- 한글 제목은 아직 목록에 나오지 않고, 대신 게임 ID가 나옵니다.
+- 게임기의 화면 키보드로는 영문과 숫자만 검색할 수 있습니다.
+- 이어서 실행한 기록은 Duo Lite에서 13분, RG DS에서 4분이 가장 깁니다. 더 오래 플레이해도 괜찮은지는 아직 모릅니다.
+
+## 크레딧과 라이선스
+
+LeVita는 [Noctil Patchworks (@ievy3)](https://github.com/ievy3)가 만듭니다. PS Vita 에뮬레이션은 [Vita3K](https://github.com/Vita3K/Vita3K) 팀과 기여자들이 쌓아 온 성과이며, LeVita는 그 소스를 고쳐 만든 프로그램입니다. [Vita3K-Plus](https://github.com/nckstwrt/Vita3K-Plus)의 수정도 골라 옮겼고, 그중 일부는 [Vita3K-nx](https://github.com/NaGaa95/Vita3K-nx)에서 온 것입니다. 실제 PS Vita와 맞는지는 [VitaAutotests](https://github.com/Vita3K/VitaAutotests)로 확인하고, 그래픽 드라이버는 [Mesa](https://mesa3d.org)를 씁니다.
+
+시스템은 [BananaLinux](https://github.com/Bananalinux/BananaLinux) 프로젝트의 BananaOS입니다. Duo Lite용으로는 [@dj5927](https://github.com/dj5927)의 [BananaOS Duo](https://github.com/dj5927/BananaLinux-Duo)와 [@rzrbld](https://github.com/rzrbld)의 [Duo Lite 포트](https://github.com/rzrbld/bananaos_duo)가 있습니다. 모든 분께 감사드립니다.
+
+LeVita의 문제는 위에 적은 프로젝트들이 아니라 [여기](https://github.com/ievy3/LeVita/issues)에 알려 주세요.
+
+LeVita의 소스는 Vita3K와 같이 [GNU GPL 2판 이상](LICENSE)을 따릅니다. 외부 구성 요소는 각자의 라이선스를 따릅니다.
+
+<sub>PlayStation과 PS Vita는 Sony Interactive Entertainment의 상표입니다.</sub>
