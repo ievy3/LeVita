@@ -4,7 +4,7 @@
 
 <p align="center"><strong>A PS Vita emulator for BananaOS on the Retroid Pocket Duo Lite and the Anbernic RG DS series, being built for their two screens.</strong></p>
 
-<p align="center"><em>First test build · Duo Lite only</em></p>
+<p align="center"><em>Test build 0.1.1 · Duo Lite and RG DS</em></p>
 
 <p align="center"><sub>Independent project based on Vita3K, not an official Vita3K build. Not affiliated with Sony Interactive Entertainment, Anbernic or Retroid. No games and no PS Vita firmware are included.</sub></p>
 
@@ -36,16 +36,16 @@
 
 ## Before you start
 
-- **This is the first test build.** Only the Duo Lite version can be downloaded. There is no RG DS series build yet.
+- **This is a test build.** There is one download for the Duo Lite and one for the RG DS. There is no RG DS Plus build yet.
 - **Only parts of two commercial games have been tested.** One is an RPG, tested to a little past its first battle. The other is a 3D action game, tested in short scenes from several chapters. Whether they work all the way through, or whether other games work, is not known yet.
 - **The menus are in Korean only.** There is no way to change the language yet.
 - You need games dumped from your own PS Vita, and the PS Vita firmware. The firmware is installed from the LeVita menu. There is no menu for installing games yet, so you install them with Vita3K on a PC and copy the game folders over.
 
-## Installing on the Duo Lite
+## Installing
 
-You need a Duo Lite that runs BananaOS.
+You need a Duo Lite or an RG DS that runs BananaOS.
 
-1. Download `LeVita-0.1.0-DuoLite.zip` from [Releases](https://github.com/ievy3/LeVita/releases), unpack it, and copy its `LeVita` and `store` folders to the top folder of the memory card. Merge them with folders of the same name.
+1. Download `LeVita-0.1.1-DuoLite.zip` for the Duo Lite or `LeVita-0.1.1-RGDS.zip` for the RG DS from [Releases](https://github.com/ievy3/LeVita/releases), unpack it, and copy its `LeVita` and `store` folders to the top folder of the memory card. Merge them with folders of the same name.
 2. Download the firmware `PSVUPDAT.PUP` from the [PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) and the font package `PSP2UPDAT.PUP` from [this address on the PlayStation server](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us), and put them in `LeVita/firmware` on the card.
 3. From the games you installed with Vita3K on a PC, copy `ux0/app/<game ID>` to `LeVita/ux0/app` and `ux0/license/<game ID>` to `LeVita/ux0/license` on the card.
 4. Start **Apps → LeVita** on the handheld. The first screen is **펌웨어 설치** (firmware installation). Install the two files it lists, one after the other, then go back to reach the game library.
@@ -68,7 +68,8 @@ To remove LeVita, delete `store/tiles/LeVita.sh` and the `LeVita` folder from th
 
 - **A game library across both screens.** The upper screen shows the selected game's artwork, play time, last played date and graphics settings, and the lower screen shows the list. You can switch between a grid, a list and a carousel, and there are tabs for all games, recent games and favorites.
 - **Touch on the lower screen.** On the Duo Lite and RG DS, the lower screen acts as the PS Vita's rear touchpad or front touchscreen during a game. You can also show the game there and choose **앞면 터치** (Front) to touch what you see.
-- **Performance page.** On the Duo Lite, press **성능** (Performance) on the lower screen during a game to see the frame rate, CPU and GPU load and temperature, and free memory.
+- **Performance page.** On the Duo Lite and RG DS, press **성능** (Performance) on the lower screen during a game to see the frame rate, CPU and GPU load and temperature, and free memory. The GPU load is not available on the RG DS.
+- **Updates.** When LeVita starts, it looks in this repository for a new version and asks whether to install it. Games, saves and settings stay as they are. Nothing about your device or games is sent. Version 0.1.0 does not have this yet, so install 0.1.1 by hand.
 - **Settings during a game.** The pause menu has optimization options and the internal resolution. They can be saved for each game, and every option has a short explanation. Some take effect only after the game restarts.
 - **Eight internal resolutions.** From 0.5x to 2x.
 - **Save backup and restore.** Back up the saves made inside a game and restore them later. The saves that a restore replaces are also kept separately.
@@ -97,7 +98,6 @@ To remove LeVita, delete `store/tiles/LeVita.sh` and the `LeVita` folder from th
 - There are no save states. Save inside the game before you quit.
 - Save backup and restore, and the white and black themes, have been tested on a PC only.
 - There is no record yet of the in-game button layout being checked button by button on the devices.
-- On the RG DS series, Korean titles are not shown in the library yet. The game ID appears instead.
 - The on-screen keyboard can search with English letters and numbers only.
 - The longest recorded runs are 13 minutes on the Duo Lite and 4 minutes on the RG DS. Whether longer play works well is not known yet.
 

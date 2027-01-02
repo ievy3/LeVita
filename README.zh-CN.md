@@ -4,7 +4,7 @@
 
 <p align="center"><strong>适用于运行 BananaOS 的 Retroid Pocket Duo Lite 和 Anbernic RG DS 系列的 PS Vita 模拟器，正在针对双屏开发。</strong></p>
 
-<p align="center"><em>首个测试版 · 仅限 Duo Lite</em></p>
+<p align="center"><em>测试版 0.1.1 · Duo Lite 与 RG DS</em></p>
 
 <p align="center"><sub>基于 Vita3K 的独立项目，并非 Vita3K 官方版本，也与 Sony Interactive Entertainment、Anbernic 和 Retroid 无关。不包含任何游戏或 PS Vita 固件。</sub></p>
 
@@ -36,16 +36,16 @@
 
 ## 使用前须知
 
-- **这是首个测试版。** 目前只提供 Duo Lite 版下载，RG DS 系列版尚未公开。
+- **这是测试版。** 提供 Duo Lite 版和 RG DS 版下载，目前还没有 RG DS Plus 版。
 - **只测试过两款商业游戏的部分内容。** RPG 测试到首场战斗之后不久，3D 动作游戏测试了多个章节中的短场景。两款游戏能否从头玩到尾，以及其他游戏能否运行，目前还不清楚。
 - **菜单只有韩文。** 目前还不能切换语言。
 - 需要从自己的 PS Vita 中提取的游戏，以及 PS Vita 固件。固件可以在 LeVita 菜单中安装。目前还没有用于安装游戏的菜单，需要在 PC 上用 Vita3K 安装，再把游戏文件夹复制过去。
 
-## 在 Duo Lite 上安装
+## 安装
 
-需要一台运行 BananaOS 的 Duo Lite。
+需要一台运行 BananaOS 的 Duo Lite 或 RG DS。
 
-1. 从 [Releases](https://github.com/ievy3/LeVita/releases) 下载 `LeVita-0.1.0-DuoLite.zip`，解压后把其中的 `LeVita` 和 `store` 文件夹复制到存储卡的根目录。如有同名文件夹，请合并。
+1. 从 [Releases](https://github.com/ievy3/LeVita/releases) 下载安装包（Duo Lite 用 `LeVita-0.1.1-DuoLite.zip`，RG DS 用 `LeVita-0.1.1-RGDS.zip`），解压后把其中的 `LeVita` 和 `store` 文件夹复制到存储卡的根目录。如有同名文件夹，请合并。
 2. 从 [PlayStation 官方页面](https://www.playstation.com/en-us/support/hardware/psvita/system-software/)下载基本固件 `PSVUPDAT.PUP`，从 [PlayStation 服务器的此地址](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us)下载字体包 `PSP2UPDAT.PUP`，放入存储卡的 `LeVita/firmware`。
 3. 把在 PC 上用 Vita3K 安装的游戏的 `ux0/app/<游戏 ID>` 文件夹复制到存储卡的 `LeVita/ux0/app`，把 `ux0/license/<游戏 ID>` 文件夹复制到 `LeVita/ux0/license`。
 4. 在掌机上启动 **Apps → LeVita**。首次启动会显示 **펌웨어 설치**（固件安装）画面。依次安装列出的两个文件，然后返回即可进入游戏库。
@@ -68,7 +68,8 @@
 
 - **横跨双屏的游戏库。** 上屏显示所选游戏的背景图、游玩时间、上次游玩日期和图形设置，下屏显示列表。可以切换网格、列表和轮播视图，并有全部、最近、收藏三个标签页。
 - **下屏触控。** 在 Duo Lite 和 RG DS 上，游戏中的下屏会变成 PS Vita 的背面触摸板或正面触摸屏。也可以让下屏显示游戏画面，再选择 **앞면 터치**（正面触摸），看到哪里就直接点哪里。
-- **性能面板。** 在 Duo Lite 上，游戏中点按下屏的 **성능**（性能），即可查看帧率、CPU 和 GPU 的占用率与温度以及剩余内存。
+- **性能面板。** 在 Duo Lite 和 RG DS 上，游戏中点按下屏的 **성능**（性能），即可查看帧率、CPU 和 GPU 的占用率与温度以及剩余内存。RG DS 上不显示 GPU 占用率。
+- **更新。** LeVita 启动时会在本仓库检查是否有新版本，有则询问是否安装。游戏、存档和设置保持不变，不会发送设备或游戏信息。0.1.0 还没有此功能，因此 0.1.1 需要手动安装。
 - **游戏中更改设置。** 在暂停菜单中可以更改优化选项和内部分辨率。设置可以按游戏分别保存，每个选项都有简短说明。部分选项需要重新启动游戏才会生效。
 - **八档内部分辨率。** 从 0.5 倍到 2 倍。
 - **存档备份与恢复。** 可以备份在游戏内保存的存档，之后再恢复。恢复前的存档也会另外保留。
@@ -97,7 +98,6 @@
 - 没有即时存档功能。退出前请在游戏内存档。
 - 存档备份与恢复，以及白色和黑色主题，只在 PC 上测试过。
 - 目前还没有在设备上逐个确认游戏内按键对应关系的记录。
-- 在 RG DS 系列上，游戏库目前还不能显示韩文标题，会以游戏 ID 代替。
 - 掌机的屏幕键盘只能用英文字母和数字搜索。
 - 连续运行的最长记录是 Duo Lite 上 13 分钟、RG DS 上 4 分钟。更长时间游玩是否稳定，目前还不清楚。
 

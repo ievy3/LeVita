@@ -4,7 +4,7 @@
 
 <p align="center"><strong>BananaOS를 쓰는 Retroid Pocket Duo Lite와 Anbernic RG DS 시리즈용 PS Vita 에뮬레이터. 두 화면에 맞춰 만들고 있습니다.</strong></p>
 
-<p align="center"><em>첫 시험판 · Duo Lite 전용</em></p>
+<p align="center"><em>시험판 0.1.1 · Duo Lite와 RG DS</em></p>
 
 <p align="center"><sub>Vita3K를 바탕으로 만든 독립 프로젝트이며 Vita3K 공식 빌드가 아닙니다. Sony Interactive Entertainment, Anbernic, Retroid와도 관계없습니다. 게임과 PS Vita 펌웨어는 들어 있지 않습니다.</sub></p>
 
@@ -36,16 +36,16 @@
 
 ## 먼저 알아 두세요
 
-- **첫 시험판입니다.** 지금은 Duo Lite용만 내려받을 수 있습니다. RG DS 시리즈용은 아직 공개하지 않았습니다.
+- **시험판입니다.** Duo Lite용과 RG DS용을 내려받을 수 있습니다. RG DS Plus용은 아직 없습니다.
 - **상용 게임은 두 편의 일부만 시험했습니다.** RPG는 첫 전투를 조금 지난 곳까지, 3D 액션 게임은 여러 챕터의 짧은 장면을 시험했습니다. 두 게임이 끝까지 되는지, 다른 게임도 되는지는 아직 모릅니다.
 - **메뉴는 한국어뿐입니다.** 언어를 바꾸는 기능은 아직 없습니다.
 - 본인의 PS Vita에서 직접 추출한 게임이 필요합니다. PS Vita 펌웨어도 필요하며, 펌웨어는 LeVita 메뉴에서 설치합니다. 게임을 설치하는 메뉴는 아직 없어서 PC의 Vita3K로 설치한 게임 폴더를 옮겨 씁니다.
 
-## Duo Lite에 설치하기
+## 설치하기
 
-BananaOS가 깔린 Duo Lite가 필요합니다.
+BananaOS가 깔린 Duo Lite나 RG DS가 필요합니다.
 
-1. [릴리스](https://github.com/ievy3/LeVita/releases)에서 `LeVita-0.1.0-DuoLite.zip`을 받아, 압축을 푼 `LeVita`와 `store` 폴더를 저장 카드의 맨 위 폴더에 복사합니다. 같은 이름의 폴더가 있으면 합칩니다.
+1. [릴리스](https://github.com/ievy3/LeVita/releases)에서 Duo Lite는 `LeVita-0.1.1-DuoLite.zip`, RG DS는 `LeVita-0.1.1-RGDS.zip`을 받아, 압축을 푼 `LeVita`와 `store` 폴더를 저장 카드의 맨 위 폴더에 복사합니다. 같은 이름의 폴더가 있으면 합칩니다.
 2. 기본 펌웨어 `PSVUPDAT.PUP`은 [PlayStation 안내 페이지](https://www.playstation.com/ko-kr/support/hardware/psvita/system-software/)에서, 글꼴 패키지 `PSP2UPDAT.PUP`은 [PlayStation 서버의 이 주소](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us)에서 받아 카드의 `LeVita/firmware`에 넣습니다.
 3. PC의 Vita3K로 설치한 게임의 `ux0/app/<게임 ID>` 폴더를 카드의 `LeVita/ux0/app`에, `ux0/license/<게임 ID>` 폴더를 `LeVita/ux0/license`에 복사합니다.
 4. 게임기에서 **Apps → LeVita**를 켭니다. 처음에는 **펌웨어 설치** 화면이 나옵니다. 찾은 파일 두 개를 하나씩 설치하고 뒤로 가면 게임 목록이 나옵니다.
@@ -68,7 +68,8 @@ BananaOS가 깔린 Duo Lite가 필요합니다.
 
 - **두 화면을 쓰는 게임 목록.** 위 화면에는 고른 게임의 그림, 플레이 시간, 마지막 실행일, 그래픽 설정이 나오고 아래 화면에는 목록이 나옵니다. 그리드, 목록, 캐러셀로 바꿔 볼 수 있고 전체, 최근, 즐겨찾기 탭이 있습니다.
 - **아래 화면으로 터치.** Duo Lite와 RG DS에서는 게임 중에 아래 화면이 PS Vita의 뒷면 터치패드나 앞면 터치스크린이 됩니다. 아래에도 게임 화면을 띄우고 **앞면 터치**를 고르면 보이는 곳을 바로 누를 수 있습니다.
-- **성능 현황판.** Duo Lite에서는 게임 중 아래 화면의 **성능**을 누르면 FPS, CPU와 GPU의 사용률과 온도, 남은 메모리가 나옵니다.
+- **성능 현황판.** Duo Lite와 RG DS에서는 게임 중 아래 화면의 **성능**을 누르면 FPS, CPU와 GPU의 사용률과 온도, 남은 메모리가 나옵니다. RG DS에서는 GPU 사용률이 나오지 않습니다.
+- **업데이트.** LeVita를 켤 때 새 판이 있는지 이 저장소에서 확인하고, 있으면 설치할지 묻습니다. 게임, 세이브와 설정은 그대로입니다. 기기나 게임 정보는 보내지 않습니다. 0.1.0에는 이 기능이 없어 0.1.1은 직접 설치해야 합니다.
 - **게임 중에 바꾸는 설정.** 일시정지 메뉴에서 최적화 항목과 내부 해상도를 바꿉니다. 게임마다 따로 저장할 수 있고, 항목마다 짧은 설명이 나옵니다. 일부는 게임을 다시 시작해야 적용됩니다.
 - **내부 해상도 여덟 단계.** 0.5배부터 2배까지 고릅니다.
 - **세이브 백업과 복원.** 게임 안에서 저장한 세이브를 백업했다가 나중에 복원합니다. 복원 직전의 세이브도 따로 남깁니다.
@@ -97,7 +98,6 @@ BananaOS가 깔린 Duo Lite가 필요합니다.
 - 아무 때나 저장하는 상태 저장 기능은 없습니다. 끄기 전에 게임 안에서 저장해야 합니다.
 - 세이브 백업과 복원, 화이트와 블랙 테마는 PC에서만 시험했습니다.
 - 게임 안의 버튼 배치를 기기에서 하나씩 눌러 확인한 기록은 아직 없습니다.
-- RG DS 시리즈에서는 한글 제목이 아직 목록에 나오지 않고, 대신 게임 ID가 나옵니다.
 - 게임기의 화면 키보드로는 영문과 숫자만 검색할 수 있습니다.
 - 이어서 실행한 기록은 Duo Lite에서 13분, RG DS에서 4분이 가장 깁니다. 더 오래 플레이해도 괜찮은지는 아직 모릅니다.
 

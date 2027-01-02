@@ -1,0 +1,3 @@
+# LeVita reads this file to find updates: handheld, version, bytes, SHA-256, address
+DuoLite 0.1.1 30847669 f85cf03234de24737380557dc8f61593e7ee3202aa094ccddd626cf38d2efeac https://github.com/ievy3/LeVita/releases/download/v0.1.1/LeVita-0.1.1-DuoLite.zip
+RGDS 0.1.1 37691474 90e33826fa02b003f14e956a66a23ad1661e7476d064b880da24006107dc250c https://github.com/ievy3/LeVita/releases/download/v0.1.1/LeVita-0.1.1-RGDS.zip
