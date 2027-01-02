@@ -1,0 +1,57 @@
+name: Game report / 게임 보고 / 游戏报告
+description: Tell others how far a game works.
+title: "[Game ID] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports about games that work are welcome too. Please do not upload games, firmware, license files or keys.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device / 기기 / 设备
+      options:
+        - Retroid Pocket Duo Lite
+        - Anbernic RG DS
+        - Other / 기타 / 其他
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: BananaOS version / 버전 / 版本
+      placeholder: "0.8.3"
+    validations:
+      required: true
+  - type: input
+    id: levita
+    attributes:
+      label: LeVita version / 버전 / 版本
+      description: START → LeVita 업데이트
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Title and game ID / 제목과 게임 ID / 标题和游戏 ID
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How far does it work / 어디까지 되나요 / 能运行到哪里
+      options:
+        - Playable from start to end / 끝까지 됨 / 可通关
+        - Playable for a while / 한동안 플레이됨 / 可以玩一段时间
+        - Menus or intro only / 메뉴나 도입부까지만 / 只到菜单或开场
+        - Does not start / 켜지지 않음 / 无法启动
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Details / 자세한 내용 / 详细情况
+      description: How long you played, settings you changed, and problems with the picture, sound or buttons.
+    validations:
+      required: true

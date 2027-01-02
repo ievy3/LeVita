@@ -1,0 +1,50 @@
+name: Problem / 문제 / 问题
+description: LeVita does not start, a menu fails, an update stops, or a game has a problem.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, 한국어 and 中文 are all fine. Please do not upload games, firmware, license files or keys.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device / 기기 / 设备
+      options:
+        - Retroid Pocket Duo Lite
+        - Anbernic RG DS
+        - Other / 기타 / 其他
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: BananaOS version / 버전 / 版本
+      placeholder: "0.8.3"
+    validations:
+      required: true
+  - type: input
+    id: levita
+    attributes:
+      label: LeVita version / 버전 / 版本
+      description: START → LeVita 업데이트
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game ID / 게임 ID / 游戏 ID
+      description: Only if it happens in a game. For example PCSX00000, shown under the title in the library.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / 무슨 일이 있었나요 / 发生了什么
+      description: What you did, what you expected and what you saw. Does it happen every time?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log / 로그 / 日志
+      description: Attach LeVita/home/cache/Vita3K/vita3k.log from the card, copied right after the problem.
