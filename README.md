@@ -45,7 +45,7 @@
 
 You need a Duo Lite that runs BananaOS.
 
-1. Download `LeVita-0.1-DuoLite.zip` from [Releases](https://github.com/ievy3/LeVita/releases), unpack it, and copy its `LeVita` and `store` folders to the top folder of the memory card. Merge them with folders of the same name.
+1. Download `LeVita-0.1.0-DuoLite.zip` from [Releases](https://github.com/ievy3/LeVita/releases), unpack it, and copy its `LeVita` and `store` folders to the top folder of the memory card. Merge them with folders of the same name.
 2. Download the firmware `PSVUPDAT.PUP` from the [PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) and the font package `PSP2UPDAT.PUP` from [this address on the PlayStation server](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us), and put them in `LeVita/firmware` on the card.
 3. From the games you installed with Vita3K on a PC, copy `ux0/app/<game ID>` to `LeVita/ux0/app` and `ux0/license/<game ID>` to `LeVita/ux0/license` on the card.
 4. Start **Apps → LeVita** on the handheld. The first screen is **펌웨어 설치** (firmware installation). Install the two files it lists, one after the other, then go back to reach the game library.

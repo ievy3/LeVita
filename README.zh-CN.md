@@ -45,7 +45,7 @@
 
 需要一台运行 BananaOS 的 Duo Lite。
 
-1. 从 [Releases](https://github.com/ievy3/LeVita/releases) 下载 `LeVita-0.1-DuoLite.zip`，解压后把其中的 `LeVita` 和 `store` 文件夹复制到存储卡的根目录。如有同名文件夹，请合并。
+1. 从 [Releases](https://github.com/ievy3/LeVita/releases) 下载 `LeVita-0.1.0-DuoLite.zip`，解压后把其中的 `LeVita` 和 `store` 文件夹复制到存储卡的根目录。如有同名文件夹，请合并。
 2. 从 [PlayStation 官方页面](https://www.playstation.com/en-us/support/hardware/psvita/system-software/)下载基本固件 `PSVUPDAT.PUP`，从 [PlayStation 服务器的此地址](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us)下载字体包 `PSP2UPDAT.PUP`，放入存储卡的 `LeVita/firmware`。
 3. 把在 PC 上用 Vita3K 安装的游戏的 `ux0/app/<游戏 ID>` 文件夹复制到存储卡的 `LeVita/ux0/app`，把 `ux0/license/<游戏 ID>` 文件夹复制到 `LeVita/ux0/license`。
 4. 在掌机上启动 **Apps → LeVita**。首次启动会显示 **펌웨어 설치**（固件安装）画面。依次安装列出的两个文件，然后返回即可进入游戏库。

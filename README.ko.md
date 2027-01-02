@@ -45,7 +45,7 @@
 
 BananaOS가 깔린 Duo Lite가 필요합니다.
 
-1. [릴리스](https://github.com/ievy3/LeVita/releases)에서 `LeVita-0.1-DuoLite.zip`을 받아, 압축을 푼 `LeVita`와 `store` 폴더를 저장 카드의 맨 위 폴더에 복사합니다. 같은 이름의 폴더가 있으면 합칩니다.
+1. [릴리스](https://github.com/ievy3/LeVita/releases)에서 `LeVita-0.1.0-DuoLite.zip`을 받아, 압축을 푼 `LeVita`와 `store` 폴더를 저장 카드의 맨 위 폴더에 복사합니다. 같은 이름의 폴더가 있으면 합칩니다.
 2. 기본 펌웨어 `PSVUPDAT.PUP`은 [PlayStation 안내 페이지](https://www.playstation.com/ko-kr/support/hardware/psvita/system-software/)에서, 글꼴 패키지 `PSP2UPDAT.PUP`은 [PlayStation 서버의 이 주소](http://dus01.psp2.update.playstation.net/update/psp2/image/2022_0209/sd_59dcf059d3328fb67be7e51f8aa33418/PSP2UPDAT.PUP?dest=us)에서 받아 카드의 `LeVita/firmware`에 넣습니다.
 3. PC의 Vita3K로 설치한 게임의 `ux0/app/<게임 ID>` 폴더를 카드의 `LeVita/ux0/app`에, `ux0/license/<게임 ID>` 폴더를 `LeVita/ux0/license`에 복사합니다.
 4. 게임기에서 **Apps → LeVita**를 켭니다. 처음에는 **펌웨어 설치** 화면이 나옵니다. 찾은 파일 두 개를 하나씩 설치하고 뒤로 가면 게임 목록이 나옵니다.
